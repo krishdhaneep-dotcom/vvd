@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - StudentShow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><span class="logo-icon">🎓</span><span class="logo-text">StudentShow</span></div>
+  </nav>
+
+  <main class="auth-page">
+    <div class="auth-card glass">
+      <h2>Welcome back</h2>
+      <p class="small muted">This is a placeholder login form. When you have a backend, change the form <code>action</code> to your server endpoint.</p>
+      <form action="/login" method="post" class="auth-form" onsubmit="return false;">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required minlength="4">
+        <div class="auth-actions">
+          <button type="submit" class="btn gradient">Login</button>
+          <button id="demoLogin" type="button" class="btn ghost">Demo Login</button>
+        </div>
+      </form>
+      <p class="small muted">Don't have a backend? Use <strong>Demo Login</strong> to continue to the showcase.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">© 2025 StudentShow</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/** Dark neon StudentShow theme **/
+:root{
+  --bg-1: #030417;
+  --bg-2: #07112a;
+  --accent-1: #4f46e5;
+  --accent-2: #06b6d4;
+  --glass: rgba(255,255,255,0.04);
+  --card: rgba(255,255,255,0.03);
+  --text: #e6eefc;
+  --muted: #9aa6c0;
+  --radius: 14px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background: radial-gradient(1200px 600px at 10% 20%, rgba(6,11,33,0.7), transparent),
+              radial-gradient(900px 500px at 90% 80%, rgba(14,26,48,0.6), transparent),
+              linear-gradient(180deg,var(--bg-1),var(--bg-2));
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* navbar */
+.navbar{
+  display:flex;align-items:center;justify-content:space-between;padding:18px 36px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  box-shadow: 0 2px 20px rgba(2,6,23,0.3) inset;
+  position:sticky;top:0;backdrop-filter: blur(6px);z-index:20;
+}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--accent-2)}
+.logo-icon{font-size:20px;filter:drop-shadow(0 6px 18px rgba(6,182,212,0.12))}
+.nav-buttons .btn{margin-left:10px;text-decoration:none}
+.btn{display:inline-block;padding:10px 16px;border-radius:999px;font-weight:600;border:none;cursor:pointer;transition:all .25s ease}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,0.06);box-shadow:none}
+.btn.gradient{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;box-shadow:0 8px 30px rgba(79,70,229,0.18)}
+.btn.cta{background:linear-gradient(90deg,var(--accent-2),#7c3aed);color:white;padding:12px 26px;font-size:16px;box-shadow:0 18px 50px rgba(7,18,46,0.6)}
+
+/* hero */
+.hero-wrap{height:78vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.hero-content{text-align:center;max-width:920px;animation:fadeUp .9s ease both}
+.hero-title{font-size:48px;letter-spacing:-1px;margin-bottom:12px;font-weight:800}
+.neon{color:var(--accent-2);text-shadow:0 6px 30px rgba(6,182,212,0.12), 0 0 40px rgba(6,182,212,0.06);background:linear-gradient(90deg,var(--accent-2),var(--accent-1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{color:var(--muted);font-size:16px;margin-bottom:20px}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+/* layout */
+.container{max-width:1100px;margin:28px auto;padding:18px}
+
+/* showcase grid */
+.page-heading{text-align:center;margin-top:8px;font-size:28px}
+.showcase-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:18px}
+.student-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;text-decoration:none;color:var(--text);box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.02);transition:transform .25s ease, box-shadow .25s ease}
+.student-card:hover{transform:translateY(-8px);box-shadow:0 28px 60px rgba(8,19,43,0.7);}
+
+/* portfolio */
+.portfolio{display:grid;grid-template-columns:320px 1fr;gap:26px;margin-top:20px}
+.profile-card{padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);font-size:13px;margin-top:8px}
+.section{padding:18px;border-radius:12px;margin-bottom:14px;border:1px solid rgba(255,255,255,0.03)}
+.projects .project{padding:12px;border-radius:10px;margin-bottom:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)}
+.muted{color:var(--muted)}
+
+/* glass style used frequently */
+.glass{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter: blur(8px);border:1px solid rgba(255,255,255,0.04)}
+
+/* auth page center */
+.auth-page{min-height:74vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.auth-card{width:100%;max-width:520px;padding:26px;border-radius:12px;box-shadow:0 30px 80px rgba(2,6,23,0.6)}
+.auth-form{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.auth-form label{font-size:13px;color:var(--muted)}
+.auth-form input{padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+
+/* footer */
+.site-footer{text-align:center;color:var(--muted);padding:26px 0}
+
+/* small & responsive */
+.small{font-size:13px}
+@media (max-width:900px){.hero-title{font-size:36px}.portfolio{grid-template-columns:1fr}.nav-buttons{display:none}}
+
+/* animations */
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
